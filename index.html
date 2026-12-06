@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salón Marea | Peluquería en Viña del Mar</title>
+<meta name="description" content="Cortes, color y tratamientos en Viña del Mar. Reserva tu hora por WhatsApp.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
+<style>
+:root{--ink:#1d2540;--rose:#f2c4bb;--brass:#b98a3e;--paper:#fffdfb;--line:#e9dcd6}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Bricolage Grotesque",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-weight:800;font-size:1.25rem;text-decoration:none}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600}
+.btn:hover,.btn:focus-visible{background:var(--brass);outline:2px solid var(--ink);outline-offset:2px}
+.hero{background:var(--rose);padding:72px 0 80px}
+.hero h1{font-size:clamp(2.4rem,7vw,4.6rem);line-height:1.02;margin:0 0 18px;font-weight:800;max-width:14ch}
+.hero p{font-size:1.15rem;max-width:46ch;margin:0 0 28px}
+section{padding:56px 0}
+h2{font-size:1.9rem;margin:0 0 24px}
+.menu{list-style:none;margin:0;padding:0;max-width:640px}
+.menu li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
+.menu span{font-weight:600}
+.menu small{display:block;font-weight:400;opacity:.75}
+.menu b{color:var(--brass);white-space:nowrap}
+.info{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.info h3{margin:0 0 8px}
+.info p{margin:0 0 6px}
+footer{background:var(--ink);color:#fff;padding:28px 0;font-size:.9rem}
+@media (prefers-reduced-motion:no-preference){.btn{transition:background .2s}}
+</style>
+</head>
+<body>
+<!-- EDITA AQUÍ: nombre, textos, precios, teléfono y dirección. Busca los textos entre corchetes [ ]. -->
+<div class="wrap"><header>
+  <a class="logo" href="#">Salón Marea</a>
+  <a class="btn wa" href="#">Reservar hora</a>
+</header></div>
+
+<div class="hero"><div class="wrap">
+  <h1>Tu corte, como lo imaginaste.</h1>
+  <p>Cortes, color y tratamientos en Viña del Mar. Atención con hora, sin esperas largas.</p>
+  <a class="btn wa" href="#">Escríbenos por WhatsApp</a>
+</div></div>
+
+<section><div class="wrap">
+  <h2>Servicios y precios</h2>
+  <ul class="menu">
+    <li><span>Corte mujer<small>Lavado y secado incluidos</small></span><b>$[15.000]</b></li>
+    <li><span>Corte hombre<small>Con máquina o tijera</small></span><b>$[8.000]</b></li>
+    <li><span>Color completo<small>Consulta el largo de tu pelo</small></span><b>desde $[35.000]</b></li>
+    <li><span>Mechas y balayage</span><b>desde $[55.000]</b></li>
+    <li><span>Alisado y tratamientos</span><b>desde $[30.000]</b></li>
+    <li><span>Peinado para eventos</span><b>$[20.000]</b></li>
+  </ul>
+</div></section>
+
+<section style="background:#f8f1ee"><div class="wrap info">
+  <div>
+    <h3>Horario</h3>
+    <p>Lunes a viernes: [10:00 a 19:00]</p>
+    <p>Sábado: [10:00 a 16:00]</p>
+    <p>Domingo: cerrado</p>
+  </div>
+  <div>
+    <h3>Dónde estamos</h3>
+    <p>[Calle Ejemplo 123, Viña del Mar]</p>
+    <p><a href="https://www.google.com/maps/search/?api=1&query=Vi%C3%B1a+del+Mar" id="map" target="_blank" rel="noopener">Ver en Google Maps</a></p>
+  </div>
+  <div>
+    <h3>Reservas</h3>
+    <p>Las horas se agendan por WhatsApp. Cuéntanos qué servicio quieres y te confirmamos el mismo día.</p>
+    <a class="btn wa" href="#">Reservar hora</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© <span id="y"></span> Salón Marea. Todos los derechos reservados.</div></footer>
+
+<script>
+// EDITA AQUÍ: número en formato internacional, sin + ni espacios (Chile: 569 + 8 dígitos)
+var WHATSAPP = "56900000000";
+var MENSAJE = "Hola, quiero reservar una hora";
+document.querySelectorAll(".wa").forEach(function(a){
+  a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(MENSAJE);
+  a.target = "_blank"; a.rel = "noopener";
+});
+document.getElementById("y").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

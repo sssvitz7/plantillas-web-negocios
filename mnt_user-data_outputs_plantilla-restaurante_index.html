@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Caleta | Restaurante en Viña del Mar</title>
+<meta name="description" content="Cocina casera y mariscos frescos en Viña del Mar. Mira la carta y reserva por WhatsApp.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Young+Serif&display=swap">
+<style>
+:root{--green:#1f3d2e;--mustard:#e0a82e;--paper:#fbfaf6;--text:#25302a;--line:#d9d6cb}
+*{box-sizing:border-box}
+body{margin:0;font-family:Karla,system-ui,sans-serif;color:var(--text);background:var(--paper);line-height:1.6;font-size:1.05rem}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;color:var(--green)}
+a{color:inherit}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-family:"Young Serif",Georgia,serif;font-size:1.4rem;color:var(--green);text-decoration:none}
+.btn{display:inline-block;background:var(--mustard);color:#1b1b1b;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:700}
+.btn:hover,.btn:focus-visible{background:var(--green);color:#fff;outline:2px solid var(--green);outline-offset:2px}
+.hero{background:var(--green);color:#fff;padding:80px 0}
+.hero h1{color:#fff;font-size:clamp(2.4rem,7vw,4.4rem);line-height:1.05;margin:0 0 16px;max-width:15ch}
+.hero p{max-width:46ch;margin:0 0 28px;font-size:1.15rem}
+section{padding:56px 0}
+h2{font-size:2rem;margin:0 0 8px}
+.sub{margin:0 0 28px;opacity:.8}
+.carta{display:grid;gap:8px 56px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.carta h3{margin:24px 0 4px;font-size:1.3rem;border-bottom:2px solid var(--mustard);padding-bottom:4px}
+.plato{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.plato small{display:block;opacity:.75}
+.plato b{white-space:nowrap}
+.info{background:#f0ece0}
+.cols{display:grid;gap:32px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.cols h3{margin:0 0 8px}
+.cols p{margin:0 0 6px}
+footer{background:var(--green);color:#fff;padding:26px 0;font-size:.9rem}
+</style>
+</head>
+<body>
+<!-- EDITA AQUÍ: nombre, platos, precios, horario, dirección y WhatsApp. Busca los textos entre corchetes [ ]. -->
+<div class="wrap"><nav>
+  <a class="logo" href="#">La Caleta</a>
+  <a class="btn wa" href="#">Reservar mesa</a>
+</nav></div>
+
+<div class="hero"><div class="wrap">
+  <h1>Cocina casera, hecha con calma.</h1>
+  <p>Mariscos frescos y platos de siempre, a pasos del mar. Almuerzos de lunes a sábado.</p>
+  <a class="btn wa" href="#">Reservar por WhatsApp</a>
+</div></div>
+
+<section><div class="wrap">
+  <h2>La carta</h2>
+  <p class="sub">Precios en pesos chilenos. Consulta por el plato del día.</p>
+  <div class="carta">
+    <div>
+      <h3>Para empezar</h3>
+      <div class="plato"><span>Empanadas de queso y camarón<small>Porción de 3</small></span><b>$[6.500]</b></div>
+      <div class="plato"><span>Ceviche de reineta<small>Con cilantro y cebolla morada</small></span><b>$[8.900]</b></div>
+      <div class="plato"><span>Machas a la parmesana</span><b>$[9.800]</b></div>
+      <h3>Postres</h3>
+      <div class="plato"><span>Panqueque celestino</span><b>$[4.200]</b></div>
+      <div class="plato"><span>Leche asada</span><b>$[3.500]</b></div>
+    </div>
+    <div>
+      <h3>Platos de fondo</h3>
+      <div class="plato"><span>Pescado frito del día<small>Con ensalada chilena o papas fritas</small></span><b>$[11.500]</b></div>
+      <div class="plato"><span>Pastel de choclo<small>Con pino de carne y pollo</small></span><b>$[9.900]</b></div>
+      <div class="plato"><span>Paila marina<small>Para una persona</small></span><b>$[12.900]</b></div>
+      <div class="plato"><span>Lomo saltado</span><b>$[11.900]</b></div>
+      <h3>Bebidas</h3>
+      <div class="plato"><span>Jugo natural</span><b>$[3.200]</b></div>
+      <div class="plato"><span>Bebida 350 cc</span><b>$[2.500]</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="info"><div class="wrap cols">
+  <div>
+    <h3>Horario</h3>
+    <p>Lunes a sábado: [12:30 a 16:30] y [19:30 a 23:00]</p>
+    <p>Domingo: [12:30 a 17:00]</p>
+  </div>
+  <div>
+    <h3>Dónde estamos</h3>
+    <p>[Calle Ejemplo 456, Viña del Mar]</p>
+    <p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Vi%C3%B1a+del+Mar">Ver en Google Maps</a></p>
+  </div>
+  <div>
+    <h3>Reservas y pedidos</h3>
+    <p>Reserva tu mesa o pide para llevar por WhatsApp.</p>
+    <a class="btn wa" href="#">Escribir ahora</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© <span id="y"></span> La Caleta. Todos los derechos reservados.</div></footer>
+
+<script>
+// EDITA AQUÍ: número en formato internacional, sin + ni espacios (Chile: 569 + 8 dígitos)
+var WHATSAPP = "56900000000";
+var MENSAJE = "Hola, quiero reservar una mesa";
+document.querySelectorAll(".wa").forEach(function(a){
+  a.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(MENSAJE);
+  a.target = "_blank"; a.rel = "noopener";
+});
+document.getElementById("y").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
